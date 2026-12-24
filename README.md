@@ -32,7 +32,7 @@ python Modder-Files-Only/build_mandy_pack.py --name mandy --originals path/to/or
 
 ---
 
-> **Upstream Credits & Sources:** Built upon [Sweet-Victory/protagonist-swap-mod](https://github.com/Sweet-Victory/protagonist-swap-mod) (F5 swap menu & voice gate), [Sweet-Victory/vicki-mod](https://github.com/Sweet-Victory/vicki-mod) (standalone `VVPK` loader), [Apolinario/vicki-love](https://git.gtahub.st/Apolinario/vicki-love) (`dialogue.bin` / `vicki-pack` tooling), and JoJohanse's RVC `mandy6` voice conversion release.
+> **Upstream Credits & Sources:** Built upon [Sweet-Victory/protagonist-swap-mod](https://github.com/Sweet-Victory/protagonist-swap-mod) (F5 swap menu & voice gate), [Sweet-Victory/vicki-mod](https://github.com/Sweet-Victory/vicki-mod) (standalone `VVPK` loader), [Apolinario/vicki-love](https://git.gtahub.st/Apolinario/vicki-love) (`dialogue.bin` / `vicki-pack` tooling), and JoJohanse's RVC `mandy6` voice conversion release (originaly 20GBs).
 
 ---
 
