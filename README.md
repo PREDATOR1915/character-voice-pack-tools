@@ -13,6 +13,8 @@ Lightweight, non-destructive character voice conversion tools (`VVPK` `.pack` & 
 2. Launch the game, open the **F5** Protagonist Swap menu, select **Mandy** or **Vicki**, and set **Vicki voice = Off** in F5 so built-in hooks do not collide.
 3. To revert to Lucia's original voice, simply move the voice `.dll` out of `mods\`.
 
+> **Note:** Both the **Mandy** and **Vicki** voice packs replace **Lucia's** dialogue lines only (**Jason** keeps his original voice).
+
 ## Custom Character Conversion (`build_mandy_pack.py`)
 To build a drop-in `VVPK` `.pack` for any other RVC-converted character voice set:
 ```bash
