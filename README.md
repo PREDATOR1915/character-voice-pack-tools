@@ -17,3 +17,14 @@ Lightweight, non-destructive character voice conversion tools (`VVPK` `.pack` & 
 To build a drop-in `VVPK` `.pack` for any other RVC-converted character voice set:
 ```bash
 python build_mandy_pack.py --name mandy --originals path/to/originals --voices path/to/new_voices --template-dir path/to/base_vicki --rpf "Game/pack/story000/story000.rpf" --out "VODKA/mods"
+```
+
+---
+
+> **Upstream Credits & Sources:** Built upon [Sweet-Victory/protagonist-swap-mod](https://github.com) (F5 swap menu & voice gate), [Sweet-Victory/vicki-mod](https://github.com) (standalone `VVPK` loader), [Apolinario/vicki-love](https://github.com) (`dialogue.bin` / `vicki-pack` tooling), and JoJohanse's RVC `mandy6` voice conversion release.
+
+---
+
+<p align="center">
+  <sub>Compiled by PREDATOR • Built in collaboration with Google AI • Non-destructive modding pipeline for VODKA v0.9.2 • Code & documentation only (no copyrighted game assets included)</sub>
+</p>
