@@ -1,2 +1,19 @@
-# character-voice-pack-tools
-Lightweight, non-destructive character voice pack converter (VVPK &amp; dialogue.bin) for VODKA (v0.9.2) &amp; Protagonist Swap — featuring Mandy's voice pack
+# Character Voice Pack & Converter Tools (VODKA v0.9.2)
+**Created by PREDATOR** *(built in collaboration with Google AI)*
+
+Lightweight, non-destructive character voice conversion tools (`VVPK` `.pack` & `dialogue.bin`) and portable drop-in configurations for **VODKA v0.9.2** and **Protagonist Swap**—mirroring Vicki's lightweight architecture so Mandy's RVC voice lines run straight from `mods\` without modifying `vodka.exe` or rebuilding 20 GB base game `.rpf` archives.
+
+## Download Voice Packs (Gofile Mirror)
+* **[Download Both Voice Packs — Gofile Folder](YOUR_GOFILE_FOLDER_LINK)**
+  * **`1-Mandy-Voice-Player-Ready.zip`** (`~524 MB`) — Drop-in Mandy voice pack (`mandy-voice.dll`, `mandy-voice.ini` with `archive=auto`, and `mandy-voice.pack` with 38,515 matched lines).
+  * **`2-Vicki-Voice-Player-Ready.zip`** (`~609 MB`) — Standalone drop-in Vicki voice pack (`vicki-voice.dll`, `vicki-voice.ini` with `archive=auto`, and `vicki-voice.pack`) for side-by-side comparison or standalone use.
+
+## Quick Install (Players)
+1. Extract `mandy-voice.dll`, `mandy-voice.ini`, and `mandy-voice.pack` (or the `vicki-voice.*` equivalents) into your `mods\` folder next to `vodka.exe`. *(Keep only one voice `.dll` in `mods\` at a time.)*
+2. Launch the game, open the **F5** Protagonist Swap menu, select **Mandy** or **Vicki**, and set **Vicki voice = Off** in F5 so built-in hooks do not collide.
+3. To revert to Lucia's original voice, simply move the voice `.dll` out of `mods\`.
+
+## Custom Character Conversion (`build_mandy_pack.py`)
+To build a drop-in `VVPK` `.pack` for any other RVC-converted character voice set:
+```bash
+python build_mandy_pack.py --name mandy --originals path/to/originals --voices path/to/new_voices --template-dir path/to/base_vicki --rpf "Game/pack/story000/story000.rpf" --out "VODKA/mods"
