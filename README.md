@@ -28,7 +28,7 @@ Independent drop-in character voice packs and conversion tools for VODKA v0.9.2,
 
 > **Note:** both voice packs replace Lucia's dialogue lines only. Jason keeps his original voice.
 
-### 3. Other Launcher might need to change ur path.
+### 3. Some Launchers might need to change ur path manualy.
 
 Both `.ini` files default to relative paths (`..\Game\...`). If you use Clancy Launcher, open `mandy-voice.ini` (or `vicki-voice.ini`) and set the bottom two lines to your actual game folder:
 
