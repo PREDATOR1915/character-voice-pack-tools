@@ -2,6 +2,8 @@
 
 **Created by PREDATOR** (built in collaboration with Google AI)
 
+> **Status Update (Dec 28, 2026):** **Jason voice support + Voice Studio UI (v0.9.2)** is in final testing (**39,335+ Jason gameplay lines + 4,988 exertion SFX** packed into a single conflict-free `.dll` with dual-GPU acceleration, live hardware telemetry, and waveform stem editing). Release coming soon!
+
 Independent drop-in character voice packs and conversion tools for VODKA v0.9.2, running from `mods\` with zero edits to `vodka.exe` or `Game\pack\story000\story000.rpf`.
 
 - **Mandy Voice Pack (gameplay + cutscenes):** completely standalone and lives inside `mods\` (`mandy-voice.*` + `mandy-cutscenes.*`). Works with or without Protagonist Swap.
@@ -28,14 +30,15 @@ Independent drop-in character voice packs and conversion tools for VODKA v0.9.2,
 
 > **Note:** both voice packs replace Lucia's dialogue lines only. Jason keeps his original voice.
 
-### 3. Some Launchers might need to change ur path manualy.
+### 3. Alternate Launchers (Clancy Launcher, Darner Native & ReLove)
 
-Both `.ini` files default to relative paths (`..\Game\...`). If you use Clancy Launcher, open `mandy-voice.ini` (or `vicki-voice.ini`) and set the bottom two lines to your actual game folder:
-
-```ini
-archive=C:\Path\To\Your\Game\pack\story000\story000.rpf
-audio_archive=C:\Path\To\Your\Game\audio.rpf
-```
+* **Clancy Launcher:** Both `.ini` files default to relative paths (`..\Game\...`). Open `mandy-voice.ini` (or `vicki-voice.ini`) and set the bottom two lines to your actual game folder:
+  ```ini
+  archive=C:\Path\To\Your\Game\pack\story000\story000.rpf
+  audio_archive=C:\Path\To\Your\Game\audio.rpf
+  ```
+* **Darner Native (`darner.exe`) + ReLove:** The legacy `mandy-voice.dll` / `vicki-voice.dll` loaders hook `NtReadFile` in `vodka.exe`'s main IAT, which `darner.exe` does not import (`HOOK H2 FAIL import slot not found`).
+  * If you play on **Darner Native**, either use the community fork [jackiee/mandylove](https://gtahub.st) (which wraps my `mandy-voice.pack` + `mandy-cutscenes.pack` for Darner Native—remember to back up your saves first), **or** wait for the upcoming **1-file unified `.dll` release**, which auto-detects archives by filename and hooks across both VODKA and Darner Native out of the box.
 
 ---
 
@@ -79,3 +82,4 @@ python "For Modders (Replicate for Any Character)/cutscene_audio_tool.py" batch-
 ---
 
 *Compiled by PREDATOR • Built in collaboration with Google AI • Modding pipeline for VODKA v0.9.2 • This repository contains code and documentation only (no copyrighted game assets)*
+
