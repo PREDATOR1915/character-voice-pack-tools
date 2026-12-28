@@ -77,7 +77,7 @@ python "For Modders (Replicate for Any Character)/cutscene_audio_tool.py" batch-
 - [Sweet-Victory/protagonist-swap-mod](https://github.com/Sweet-Victory/protagonist-swap-mod): F5 swap menu and integrated Vicki voice
 - [Sweet-Victory/vicki-mod](https://github.com/Sweet-Victory/vicki-mod): standalone VVPK loader
 - [Apolinario/vicki-love](https://git.gtahub.st/Apolinario/vicki-love): `dialogue.bin` / `vicki-pack` tooling
-- [JoJohanse/mandy-total-replace](https://github.com/JoJohanse/mandy-total-replace): RVC `mandy6` model and converted cutscene stems
+- [JoJohanse/mandy-total-replace](https://github.com/JoJohanse/mandy-total-replace): RVC `mandy6` model and 17 converted cutscene stems
 
 ---
 
