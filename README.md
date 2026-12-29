@@ -2,7 +2,7 @@
 
 **Created by PREDATOR** (built in collaboration with Google AI)
 
-> **Status Update (Dec 28, 2026):** **Jason voice support + Voice Studio UI (v0.9.2)** is in final testing (**39,335+ Jason gameplay lines + 4,988 exertion SFX** packed into a single conflict-free `.dll` with dual-GPU acceleration, live hardware telemetry, and waveform stem editing). Release coming soon!
+> **Status Update (Dec 29, 2026):** **Jason (Raul) voice pack** works in gameplay: 36,130 story lines and 5,906 short lines, including phone calls. Cutscenes are still being checked, and jump, hit and damage sounds are not done yet. **Voice Studio** (the in-app line and cutscene editor) is still in testing and is not in this repository yet.
 
 Independent drop-in character voice packs and conversion tools for VODKA v0.9.2, running from `mods\` with zero edits to `vodka.exe` or `Game\pack\story000\story000.rpf`.
 
