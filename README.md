@@ -9,8 +9,6 @@ Independent drop-in character voice packs and conversion tools for VODKA v0.9.2,
 - **Mandy Voice Pack (gameplay + cutscenes):** completely standalone and lives inside `mods\` (`mandy-voice.*` + `mandy-cutscenes.*`). Works with or without Protagonist Swap.
 - **Vicki Voice Pack (gameplay only):** `2-Vicki-Voice-Player-Ready.zip` works combined with [Sweet-Victory's Protagonist Swap mod](https://github.com/Sweet-Victory/protagonist-swap-mod) or standalone.
 
-📄 [Character Voice Pack Reference (PDF)](Character-Voice-Pack-Reference.pdf)
-
 ---
 
 ## Part I — For Players
