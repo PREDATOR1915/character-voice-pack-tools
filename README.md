@@ -12,7 +12,7 @@
 Independent drop-in character voice packs and conversion tools for VODKA v0.9.2, running from `mods\` with zero edits to `vodka.exe` or `Game\pack\story000\story000.rpf`.
 
 - **Jason Voice Pack (`raul-voice.dll` ? WIP):** Custom 48 kHz Raul voice replacement for Jason (`36,130` story lines + `5,906` short gameplay lines).
-- **Mandy Voice Pack (`mandy-voice.*`):** Standalone Lucia voice replacement (`38,515+` gameplay lines). Works with or without [Sweet-Victory's Protagonist Swap mod](https://github.com).
+- **Mandy Voice Pack (`mandy-voice.*`):** Standalone Lucia voice replacement (`38,515+` gameplay lines). Works with or without [Sweet-Victory's Protagonist Swap mod](https://github.comSweet-Victory/protagonist-swap-mod).
 - **Vicki Voice Pack (`vicki-voice.*`):** Standalone gameplay-only Vicki voice replacement for Lucia (`2-Vicki-Voice-Player-Ready.zip`).
 
 ---
@@ -21,7 +21,7 @@ Independent drop-in character voice packs and conversion tools for VODKA v0.9.2,
 
 ### 1. Download Ready-to-Play Packs
 
-**[Download legacy release packs (Gofile folder)](https://gofile.io)** *(Updated 1-file unified `raul-voice.dll` & `mandy-voice.dll` packs coming soon)*
+**[Download legacy release packs (Gofile folder)](https://gofile.io/d/r8uYLUF9)** *(Updated 1-file unified `raul-voice.dll` & `mandy-voice.dll` packs coming soon)*
 
 - **`1-Mandy-Voice-Player-Ready.zip` (570 MB):** Mandy voice pack (`38,515` gameplay lines + early cutscene stems). Includes `mandy-voice.dll`, `mandy-voice.ini`, `mandy-voice.pack`, `mandy-cutscenes.dll`, `mandy-cutscenes.pack` and the PDF reference.
 - **`2-Vicki-Voice-Player-Ready.zip` (638 MB):** Gameplay-only Vicki voice pack. Includes `vicki-voice.dll`, `vicki-voice.ini`, `vicki-voice.pack` and the PDF reference. Works combined with Sweet-Victory's Protagonist Swap mod or standalone.
@@ -78,10 +78,10 @@ Extracts multi-stem RAGE ADAT cutscene containers (`flags=0xFF21` and `flags=0xF
 
 ## Upstream Credits
 
-- [Sweet-Victory/protagonist-swap-mod](https://github.com): Page Up / F5 swap menu and integrated Vicki voice
-- [Sweet-Victory/vicki-mod](https://github.com): standalone VVPK loader
-- [Apolinario/vicki-love](https://gtahub.st): `dialogue.bin` / `vicki-pack` tooling
-- [JoJohanse/mandy-total-replace](https://github.com): RVC `mandy6` model and early cutscene stems
+- [Sweet-Victory/protagonist-swap-mod](https://github.comSweet-Victory/protagonist-swap-mod): Page Up / F5 swap menu and integrated Vicki voice
+- [Sweet-Victory/vicki-mod](https://github.comSweet-Victory/vicki-mod): standalone VVPK loader
+- [Apolinario/vicki-love](https://git.gtahub.st/Apolinario/vicki-love): `dialogue.bin` / `vicki-pack` tooling
+- [JoJohanse/mandy-total-replace](https://github.comJoJohanse/mandy-total-replace): RVC `mandy6` model and early cutscene stems
 
 ---
 
