@@ -2,12 +2,12 @@
 
 **Created by PREDATOR** (built in collaboration with Google AI)
 
-> **Status Update (Dec 30, 2026 ? Day 5):**
-> * **Jason Voice Pack (`raul-voice.dll`):** Working in gameplay (`36,130` story lines + `5,906` short combat/action lines, including phone calls).
-> * **Lucia Voice Pack (`mandy-voice.dll`):** Working in gameplay (`38,703` story lines + `5,805` short gameplay lines; currently upgrading all `38,703` story lines to the unified 180-epoch Mandy model).
-> * **Both packs work simultaneously:** You can now run **Jason (`raul-voice.dll`)** and **Lucia (`mandy-voice.dll`)** together in `mods\` at the same time.
-> * **Cutscenes & Grunts:** Cutscenes remain experimental (simultaneous overlapping dialogue is a known stream-level limitation), and jump/hit/damage grunts are still being mapped.
-> * **Voice Studio (`v0.5 Beta`):** Internal GUI toolkit for extracting, transcribing, converting, testing, and building character voice packs ? coming to this repository once polished for modders.
+Status Update (Dec 31, 2026 — Day 6):
+• Jason Voice Pack ( raul-voice.dll ): Working in gameplay ( 36,143 story lines + 5,906 short combat/action lines, including phone calls) + checked dual-character cutscenes ( 578 entries). Full-archive sweep finished; filtering and patching remaining missed lines.
+• Lucia Voice Pack ( mandy-voice.dll ): Working in gameplay ( 38,707 story lines upgraded to the unified 180-epoch Mandy model + 5,805 short gameplay lines) + first 8 manually checked cutscenes ( 603 entries). Full-archive sweep in progress for remaining missed lines.
+• Both packs work simultaneously: You can now run Jason ( raul-voice.dll ) and Lucia ( mandy-voice.dll ) together in mods\ as self-contained 1-file DLLs (compatible with VODKA, Clancy, LARP & Darner Native).
+• Cutscenes & Grunts: Dual-character cutscene masking is working ( 10 / 737 scenes manually reviewed; simultaneous overlapping dialogue in mono stems remains a known limitation), and remaining jump/hit/damage grunt offsets in story000.rpf are being mapped.
+• Voice Studio ( v0.5 Beta ): Internal GUI toolkit (8 languages, shared Blue/Pink cutscene timeline editor, AI transcription browser across 41,865 lines, and 1-click DLL build/health check/backup) — coming to this repository once deterministic master offset maps are finalized for modders.
 
 Independent drop-in character voice packs and conversion tools for VODKA v0.9.2, running from `mods\` with zero edits to `vodka.exe` or `Game\pack\story000\story000.rpf`.
 
