@@ -81,7 +81,7 @@ Extracts multi-stem RAGE ADAT cutscene containers (`flags=0xFF21` and `flags=0xF
 
 - [Sweet-Victory/protagonist-swap-mod]([https://github.comSweet-Victory/protagonist-swap-mod](https://github.com/Sweet-Victory/protagonist-swap-mod): Page Up / F5 swap menu and integrated Vicki voice
 - [Apolinario/vicki-love](https://git.gtahub.st/Apolinario/vicki-love): `dialogue.bin` / `vicki-pack` tooling
-- [JoJohanse/mandy-total-replace](): RVC `mandy6` model and early cutscene stems
+- [JoJohanse/mandy-total-replace](https://github.com/JoJohanse/mandy-total-replace): RVC `mandy6` model and early cutscene stems
 
 ---
 
