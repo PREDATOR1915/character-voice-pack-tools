@@ -2,7 +2,7 @@
 
 **Created by PREDATOR** (built in collaboration with Google AI)
 
-> **Status Update (Jan 1, 2027 — Day 7):**
+> **Status Update (Jan 1, 2027 — Day 6):**
 > * **Jason Voice Pack (`raul-voice.dll` v1.0):** Working in gameplay (`36,249` story lines + `5,906` short combat/action lines, including phone calls) + checked dual-character cutscenes (`578` entries).
 > * **Lucia Voice Pack (`mandy-voice.dll` v1.0):** Working in gameplay (`38,708` story lines upgraded to the unified 180-epoch Mandy model + `5,805` short gameplay lines) + checked dual-character cutscenes (`603` entries).
 > * **Multi-DLL Chaining & 1-Click Auto-Installer:** Fixed multi-DLL IAT chaining so **Jason (`raul-voice.dll`)** and **Lucia (`mandy-voice.dll`)** run simultaneously in `mods\` with zero hook collisions, and added `Install_Voice_Mods.bat` for **VODKA**, **Larp More Better** & **Hustler** *(note: CNF uses DirectStorage and is unsupported)*.
