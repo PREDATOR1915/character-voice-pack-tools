@@ -2,13 +2,12 @@
 
 **Created by PREDATOR** (built in collaboration with Google AI)
 
-> **Status Update (Dec 31, 2026 — Day 6):**
-> * **Jason Voice Pack (`raul-voice.dll`):** Working in gameplay (`36,143` story lines + `5,906` short combat/action lines, including phone calls) + checked dual-character cutscenes (`578` entries). Full-archive sweep finished; filtering and patching remaining missed lines.
-> * **Lucia Voice Pack (`mandy-voice.dll`):** Working in gameplay (`38,707` story lines upgraded to the unified 180-epoch Mandy model + `5,805` short gameplay lines) + first `8` manually checked cutscenes (`603` entries). Full-archive sweep in progress for remaining missed lines.
-> * **Both packs work simultaneously:** You can now run **Jason (`raul-voice.dll`)** and **Lucia (`mandy-voice.dll`)** together in `mods\` as self-contained 1-file DLLs (compatible with VODKA, Clancy, LARP & Darner Native).
-> * **Cutscenes & Grunts:** Dual-character cutscene masking is working (`10 / 737` scenes manually reviewed; simultaneous overlapping dialogue in mono stems remains a known limitation), and remaining jump/hit/damage grunt offsets in `story000.rpf` are being mapped.
-> * **Voice Studio (`v0.5 Beta`):** Internal GUI toolkit (8 languages, shared Blue/Pink cutscene timeline editor, AI transcription browser across `41,865` lines, and 1-click DLL build/health check/backup) — coming to this repository once deterministic master offset maps are finalized for modders.
-
+> **Status Update (Jan 1, 2027 — Day 7):**
+> * **Jason Voice Pack (`raul-voice.dll` v1.0):** Working in gameplay (`36,249` story lines + `5,906` short combat/action lines, including phone calls) + checked dual-character cutscenes (`578` entries).
+> * **Lucia Voice Pack (`mandy-voice.dll` v1.0):** Working in gameplay (`38,708` story lines upgraded to the unified 180-epoch Mandy model + `5,805` short gameplay lines) + checked dual-character cutscenes (`603` entries).
+> * **Multi-DLL Chaining & 1-Click Auto-Installer:** Fixed multi-DLL IAT chaining so **Jason (`raul-voice.dll`)** and **Lucia (`mandy-voice.dll`)** run simultaneously in `mods\` with zero hook collisions, and added `Install_Voice_Mods.bat` for **VODKA**, **Larp More Better** & **Hustler** *(note: CNF uses DirectStorage and is unsupported)*.
+> * **Cutscenes, Rare Quotes & Grunts:** Tracking remaining rare open-world lines via transcript search & in-game unreplaced read logger (`log_unreplaced.flag`), reviewing remaining cutscenes (`10 / 737` manually checked; simultaneous overlapping dialogue in mono stems remains a known limitation), and mapping remaining jump/hit/damage grunt offsets in `story000.rpf`.
+> * **Voice Studio (`v0.5 Beta`):** Internal GUI toolkit (8 languages, shared Blue/Pink cutscene timeline editor, AI transcription browser across `41,865` lines, **In-Game Character Hunter** UI in testing, and 1-click DLL build/health check/backup) — coming to this repository once deterministic master offset maps are finalized for modders.
 
 Independent drop-in character voice packs and conversion tools for VODKA v0.9.2, running from `mods\` with zero edits to `vodka.exe` or `Game\pack\story000\story000.rpf`.
 
