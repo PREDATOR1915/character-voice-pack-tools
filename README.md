@@ -57,7 +57,6 @@ All scripts, C++ DirectStorage/IAT hook source (`unified_voice_hook.cpp`), deter
 
 ### Quick CLI Usage (Modders)
 
-```bash
 # Launch Voice Studio GUI
 python "For Modders (Replicate for Any Character)/voice_studio_app.py"
 
